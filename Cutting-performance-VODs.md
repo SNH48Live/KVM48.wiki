@@ -106,7 +106,7 @@ function cut_media()
     local src = bak
     local dst = path
 
-    local args = {"ffmpeg", "-y"}
+    local args = {"ffmpeg", "-hide_banner", "-y"}
     if start_time > 0 then
         extend_array(args, {"-ss", start_time})
     end
