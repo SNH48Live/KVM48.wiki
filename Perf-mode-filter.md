@@ -33,7 +33,7 @@ SUBS = [
    (RE(r"Team [^ ]+ ?剧场公演", re.I), r""),
    (RE(r"》公演"), r"》"),
    (RE(r"剧场公演"), r""),
-   (RE(r"(星梦Mini Live) 本期成员：(\w+)"), r"\2 \1"),
+   (RE(r"星梦 ?Mini Live (本期|参加)成员：(?P<name>\w+)"), r"星梦Mini Live \g<name>"),
    (RE(r" +\.mp4$"), r".mp4"),
    (RE(r"《N.E.W》"), r"Team NⅡ 《N.E.W》"),
    (RE(r"《以爱之名》"), r"Team NⅡ 《以爱之名》"),
