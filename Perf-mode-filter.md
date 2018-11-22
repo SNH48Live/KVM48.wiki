@@ -41,6 +41,7 @@ SUBS = [
    (RE(r"《命运的X号》"), r"Team X 《命运的X号》"),
    (RE(r"《头号新闻》"), r"Team HⅡ 《头号新闻》"),
    (RE(r"《美丽48区》"), r"Team SⅡ 《美丽48区》"),
+   (RE(r"《第48区》"), r"Team SⅡ 《第48区》"),
 ]
 
 def filter(path):
