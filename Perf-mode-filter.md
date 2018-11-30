@@ -14,10 +14,7 @@ Below is a more complete and more opinionated perf mode filter I use:
 # return value is `None`, the VOD is considered excluded and
 # automatically commented out (it can still be restored during
 # interactive editing).
-#
-# An example is given below.
-#
-#
+
 import re
 
 RE = re.compile
